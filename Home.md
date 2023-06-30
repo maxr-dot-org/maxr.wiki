@@ -4,4 +4,4 @@ Welcome to the maxr wiki!
 [How to build](How-to-build)
 
 # Translating:
-[Translating maxr](translation)
+[Translating maxr](https://github.com/maxr-dot-org/maxr/blob/develop/data/languages/readme.md)
