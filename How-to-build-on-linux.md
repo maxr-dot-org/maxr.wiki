@@ -33,14 +33,14 @@ For Fedora you can use the following command to install them:
 Download the code or get the latest release:
 https://github.com/maxr-dot-org/maxr/releases
 or clone our git repository to get the latest development version:
-`git clone https://github.com/maxr-dot-org/maxr.git`
+`git clone --recurse-submodules https://github.com/maxr-dot-org/maxr.git`
 
 ## Build steps
 
 Execute the following commands:
 
 ```shell
-git clone https://github.com/maxr-dot-org/maxr.git
+git clone --recurse-submodules https://github.com/maxr-dot-org/maxr.git
 cd maxr
 mkdir build
 cd build
